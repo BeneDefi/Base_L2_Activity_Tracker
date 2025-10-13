@@ -127,7 +127,7 @@ export default function AdsSection() {
                 <span className="min-w-0">Starmint — Play & Earn 100 USDC</span>
               </DialogTitle>
               <DialogDescription className="text-xs sm:text-sm text-muted-foreground">
-                Arcade space shooter on Base. Farcaster Mini App. Hit 10,000 points in a single run to claim your reward.
+                Arcade space shooter on Base. Farcaster Mini App. Hit 20,000 points in a single run to claim your reward.
               </DialogDescription>
             </DialogHeader>
 
