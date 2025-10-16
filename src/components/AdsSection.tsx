@@ -114,8 +114,8 @@ export default function AdsSection() {
       </Card>
 
       {/* High-priority pop-up */}
-      <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent className="sm:max-w-md z-[9999] border-0 ring-1 ring-border bg-gradient-to-b from-background/90 to-background/60 backdrop-blur-xl shadow-2xl max-w-[calc(100vw-2rem)] mx-4">
+      {/* <Dialog open={open} onOpenChange={setOpen}> */}
+        {/* <DialogContent className="sm:max-w-md z-[9999] border-0 ring-1 ring-border bg-gradient-to-b from-background/90 to-background/60 backdrop-blur-xl shadow-2xl max-w-[calc(100vw-2rem)] mx-4">
           <motion.div
             initial={{ opacity: 0, scale: 0.96, y: 6 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -127,18 +127,18 @@ export default function AdsSection() {
                 <span className="min-w-0">Starmint — Play & Earn 100 USDC</span>
               </DialogTitle>
               <DialogDescription className="text-xs sm:text-sm text-muted-foreground">
-                Arcade space shooter on Base. Farcaster Mini App. Hit 40,000 points in a single run to claim your reward.
+                Arcade space shooter on Base. Farcaster Mini App. Hit 100,000 points in a single run to claim your reward.
               </DialogDescription>
-            </DialogHeader>
+            </DialogHeader> */}
 
             {/* Benefits bullets */}
-            <ul className="mt-2 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
+            {/* <ul className="mt-2 space-y-1.5 sm:space-y-2 text-xs sm:text-sm">
               <li className="flex items-start gap-2"><ShieldCheck className="mt-0.5 h-3.5 w-3.5 sm:h-4 sm:w-4 flex-shrink-0 text-emerald-500" /> Built on Base — secure, low fees</li>
               <li className="flex items-start gap-2"><Sparkles className="mt-0.5 h-3.5 w-3.5 sm:h-4 sm:w-4 flex-shrink-0 text-blue-500" /> Farcaster Mini App — tap to play</li>
               <li className="flex items-start gap-2"><Zap className="mt-0.5 h-3.5 w-3.5 sm:h-4 sm:w-4 flex-shrink-0 text-amber-500" /> On-chain verified score</li>
-            </ul>
+            </ul> */}
 
-            <DialogFooter className="mt-4 flex-col sm:flex-row gap-2">
+            {/* <DialogFooter className="mt-4 flex-col sm:flex-row gap-2">
               <span className="hidden sm:inline-flex items-center gap-1 text-[10px] sm:text-[11px] text-muted-foreground"><ShieldCheck className="h-3 w-3" /> No gas to play</span>
               <div className="flex gap-2 w-full sm:w-auto">
                 <Button variant="secondary" onClick={() => setOpen(false)} className="flex-1 sm:flex-none sm:min-w-[104px] text-sm">Maybe later</Button>
@@ -146,14 +146,14 @@ export default function AdsSection() {
                   <a href="https://farcaster.xyz/miniapps/DEE7X1AmwTMp/space-shooter-game">Play Starmint</a>
                 </Button>
               </div>
-            </DialogFooter>
+            </DialogFooter> */}
 
-            <p className="pt-2 text-[10px] sm:text-[11px] text-muted-foreground">
+            {/* <p className="pt-2 text-[10px] sm:text-[11px] text-muted-foreground">
               By playing, you agree to the game rules. Rewards subject to verification and availability.
             </p>
           </motion.div>
         </DialogContent>
-      </Dialog>
+      </Dialog> */}
     </section>
   );
 }
