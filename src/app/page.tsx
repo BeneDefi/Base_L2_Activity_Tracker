@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import WalletConnect from "@/components/WalletConnect";
 import Dashboard from "@/components/Dashboard";
 import AdsSection from "@/components/AdsSection";
-// import { WinnersCarousel } from "@/components/WinnersCarousel";
+import { WinnersCarousel } from "@/components/WinnersCarousel";
 
 export default function Home() {
   const [address, setAddress] = useState<string>("");
@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
-      {/* <WinnersCarousel /> */}
+      <WinnersCarousel />
 
       <main className="flex-1">
         {/* Hero */}

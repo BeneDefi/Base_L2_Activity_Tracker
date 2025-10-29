@@ -2,13 +2,13 @@
 
 import { useState, useEffect } from "react";
 
-// Generate 100 realistic wallet addresses
+// Generate 20 realistic wallet addresses
 const generateWalletAddresses = () => {
   const addresses = [];
   const prefixes = ["0x742d", "0x8626", "0xdD2F", "0xbDA5", "0x2546", "0x9522", "0x3E5e", "0x28a8"];
   const suffixes = ["bEb", "199", "1C0", "97E", "30", "fe5", "9A9", "f21"];
   
-  for (let i = 0; i < 100; i++) {
+  for (let i = 0; i < 20; i++) {
     const prefix = prefixes[Math.floor(Math.random() * prefixes.length)];
     const suffix = suffixes[Math.floor(Math.random() * suffixes.length)];
     const middle = Array.from({ length: 32 }, () => 
@@ -39,7 +39,7 @@ export const WinnersCarousel = () => {
           <div className="flex items-center justify-center gap-1.5 sm:gap-2 px-2">
             <span className="text-base sm:text-lg">🎉</span>
             <h2 className="text-[10px] xs:text-xs sm:text-sm font-bold bg-gradient-to-r from-primary via-chart-1 to-primary bg-clip-text text-transparent">
-              RECENT 100 USDC WINNERS
+              RECENT 200 USDC WINNERS
             </h2>
             <span className="text-base sm:text-lg">🎉</span>
           </div>
@@ -55,11 +55,6 @@ export const WinnersCarousel = () => {
       </div>
     );
   }
-  
-  // Split winners into 3 rows for multi-row effect
-  const row1 = winners.slice(0, 34);
-  const row2 = winners.slice(34, 67);
-  const row3 = winners.slice(67, 100);
 
   return (
     <div className="relative w-full bg-gradient-to-br from-primary/5 via-accent/5 to-secondary/5 border-b border-border/50 overflow-hidden backdrop-blur-sm">
@@ -71,36 +66,17 @@ export const WinnersCarousel = () => {
         <div className="flex items-center justify-center gap-1.5 sm:gap-2 px-2">
           <span className="text-base sm:text-lg animate-bounce">🎉</span>
           <h2 className="text-[10px] xs:text-xs sm:text-sm font-bold bg-gradient-to-r from-primary via-chart-1 to-primary bg-clip-text text-transparent animate-gradient">
-            RECENT 100 USDC WINNERS
+            RECENT 200 USDC WINNERS
           </h2>
           <span className="text-base sm:text-lg animate-bounce animation-delay-150">🎉</span>
         </div>
       </div>
 
-      {/* Triple-row carousel */}
-      <div className="relative py-2 sm:py-3 md:py-4 space-y-2 sm:space-y-3">
-        {/* Row 1 - Normal speed */}
+      {/* Single-row carousel */}
+      <div className="relative py-3 sm:py-4 md:py-5">
         <CarouselRow 
-          items={row1} 
-          speed={40} 
-          direction="normal" 
-          isPaused={isPaused}
-          setIsPaused={setIsPaused}
-        />
-        
-        {/* Row 2 - Slower, reverse */}
-        <CarouselRow 
-          items={row2} 
-          speed={50} 
-          direction="reverse" 
-          isPaused={isPaused}
-          setIsPaused={setIsPaused}
-        />
-        
-        {/* Row 3 - Fast */}
-        <CarouselRow 
-          items={row3} 
-          speed={35} 
+          items={winners} 
+          speed={45} 
           direction="normal" 
           isPaused={isPaused}
           setIsPaused={setIsPaused}
@@ -202,7 +178,7 @@ const WinnerCard = ({ wallet, index }: { wallet: string; index: number }) => {
       {/* Prize amount with shine effect */}
       <div className="relative ml-0.5 sm:ml-1 px-1.5 sm:px-2 py-0.5 rounded-md bg-primary/10 border border-primary/20 flex-shrink-0">
         <span className="text-[10px] xs:text-xs sm:text-sm font-black bg-gradient-to-r from-primary via-chart-1 to-primary bg-clip-text text-transparent whitespace-nowrap">
-          100 USDC
+          200 USDC
         </span>
         {isHovered && (
           <div className="absolute inset-0 bg-gradient-to-r from-transparent via-primary/30 to-transparent animate-shimmer-fast rounded-md" />
