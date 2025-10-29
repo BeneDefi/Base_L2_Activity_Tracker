@@ -213,14 +213,25 @@ export default function AdsSection() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.9 }}
+            className="space-y-2 sm:space-y-3"
           >
             <Button
-              onClick={() => setIsOpen(false)}
+              asChild
               className="w-full h-12 sm:h-14 text-base sm:text-lg font-bold bg-gradient-to-r from-yellow-400 via-orange-500 to-pink-500 text-black hover:scale-105 transition-transform duration-200 shadow-[0_0_30px_rgba(251,191,36,0.5)] border-none"
             >
-              <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
-              Start Playing Now
-              <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 ml-2" />
+              <a href="https://farcaster.xyz/miniapps/DEE7X1AmwTMp/space-shooter-game" target="_blank" rel="noopener noreferrer">
+                <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
+                Start Playing Now
+                <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 ml-2" />
+              </a>
+            </Button>
+            
+            <Button
+              onClick={() => setIsOpen(false)}
+              variant="outline"
+              className="w-full h-10 sm:h-12 text-sm sm:text-base font-medium bg-white/5 text-white border-white/20 hover:bg-white/10 hover:text-white transition-colors duration-200"
+            >
+              Play Later
             </Button>
           </motion.div>
 
